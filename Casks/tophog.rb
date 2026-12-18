@@ -1,6 +1,6 @@
 cask "tophog" do
-  version "0.4.0"
-  sha256 "00c3bcbbcbae5c4460b7b1a258826040b25a417bc9d4acb6ef2b53387dd662e9"
+  version "0.4.1"
+  sha256 "1a3504da099daf36d3573724545904de5800a3d6bbf64bd4b8c4c56a3dfc5500"
 
   url "https://github.com/lcc40/tophog/releases/download/v#{version}/TopHog.dmg"
   name "TopHog"
