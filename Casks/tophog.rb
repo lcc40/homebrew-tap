@@ -2,8 +2,7 @@ cask "tophog" do
   version "0.4.0"
   sha256 "00c3bcbbcbae5c4460b7b1a258826040b25a417bc9d4acb6ef2b53387dd662e9"
 
-  url "https://github.com/lcc40/tophog/releases/download/v#{version}/TopHog.dmg",
-      verified: "github.com/lcc40/tophog/"
+  url "https://github.com/lcc40/tophog/releases/download/v#{version}/TopHog.dmg"
   name "TopHog"
   desc "Menu bar monitor for the apps using the most CPU and memory"
   homepage "https://tophog.spree.co.kr/"
@@ -14,7 +13,7 @@ cask "tophog" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "TopHog.app"
 
